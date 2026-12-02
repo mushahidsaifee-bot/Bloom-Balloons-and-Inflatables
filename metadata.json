@@ -1,0 +1,6 @@
+{
+  "name": "Bloom Balloons and Inflatable",
+  "description": "Bespoke balloon decorations, organic arches, event styling, and inflatable setups for birthdays, weddings, baby showers, and corporate celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
